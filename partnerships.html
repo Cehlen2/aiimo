@@ -47,6 +47,17 @@
   })();
 </script>
 <script src="motion.js?v=15" defer></script>
+<style>
+  .research-partners { text-align: center; }
+  .research-partners .partners-title { font-size: clamp(26px, 3.4vw, 38px); margin-bottom: 26px; }
+  .partner-card {
+    max-width: 720px; margin: 0 auto; text-align: left; background: var(--white); border: 1.5px solid var(--ink);
+    box-shadow: 8px 8px 0 var(--blue); padding: clamp(22px, 4vw, 36px);
+  }
+  .partner-card h3 { font-weight: 900; font-size: clamp(26px, 3.4vw, 34px); letter-spacing: -0.035em; line-height: 1.05; margin: 10px 0 12px; }
+  .partner-card p { margin: 0 0 22px; color: var(--ink-soft); font-size: 18px; }
+  .partner-card .mono { font-size: 12px; }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -82,7 +93,20 @@
     <div class="wrap">
       <div class="fig"><span>fig. 10 · partnerships</span></div>
       <h1>Partner<span class="blue">ships.</span></h1>
-      <p class="lede">The organisations that support AIIMO. We're new, so these spaces are still open.</p>
+      <p class="lede">The organisations that work with and support AIIMO.</p>
+    </div>
+  </section>
+
+  <section class="block research-partners" style="padding-block:32px 40px">
+    <div class="wrap">
+      <div class="fig"><span>research partners</span></div>
+      <h2 class="partners-title">Our research <span class="blue">partners</span></h2>
+      <article class="partner-card">
+        <span class="mono">Mathematical Institute · University of Oxford</span>
+        <h3>AI for Mathematics Atlas</h3>
+        <p>AI Mathematics Atlas is an initiative exploring how AI can support mathematical research, education and collaboration, with a particular emphasis on interpretable and teachable research workflows, mathematical rigour and academic credit.</p>
+        <a class="btn ghost small" href="https://aimathatlas.org/news/" target="_blank" rel="noopener">News and events <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+      </article>
     </div>
   </section>
 
