@@ -481,6 +481,11 @@
     .tier .slot { flex-basis: 100%; width: 100%; }
     .tier-md .slot, .tier-sm .slot { flex-basis: calc(50% - 11px); }
   }
+  /* a slot holding a partner's logo */
+  .tier .slot.filled { border-style: solid; background: var(--white); text-decoration: none; transition: transform .2s ease, box-shadow .2s ease, opacity .7s cubic-bezier(.2,.7,.2,1); }
+  .tier .slot.filled img { width: 58%; height: auto; display: block; }
+  .tier .slot.filled::after { content: none; }
+  @media (hover: hover) { .tier .slot.filled:hover { transform: translate(-3px, -3px); box-shadow: 6px 6px 0 var(--blue); } }
   .become .note { font-size: 14px; margin: 16px auto 0; }
   .motion main section .logos .slot:not(.in) { opacity: 0; transform: translateY(24px); }
   .motion main section .logos .slot { transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
